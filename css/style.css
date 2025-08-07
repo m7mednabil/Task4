@@ -1,0 +1,218 @@
+body{
+    background-color: rgb(191, 192, 193);
+}
+.heading1{
+    font-family: "Parkinsans", sans-serif;
+    font-optical-sizing: 20px;
+    font-weight: 900;
+    font-style: normal;
+    text-align: center;
+}
+.div1{
+    width: 450px;
+    height: 100px;
+    background-color: #f2f2f2;
+    margin: auto;
+    border-radius: 25px;
+}
+.line{
+    width: 300px;
+    height: 2px;
+    background-color: rgb(165, 164, 164);
+    margin: auto;
+
+}
+.iphone15 {
+    background-color: #ffffff;
+    width: 450px;
+    height: 800px;
+    float: left;
+    margin: 80px 110px ;
+    border-radius: 20px;
+}
+.iphone16 {
+    background-color: #ffffff;
+    width: 450px;
+    height: 800px;
+    float: left;
+    margin: 80px 110px;
+    border-radius: 20px;
+    
+}
+.iphone17 {
+    background-color: #ffffff;
+    width: 450px;
+    height: 800px;
+    float: left;
+    margin: 80px 110px;
+    border-radius: 20px;
+}
+.cover1 {
+    background: url("../images/coverimage1.png") no-repeat center;
+    width: 450px;
+    height: 300px;
+    border-radius: 20px;
+    background-size: cover;
+}
+.cover2 {
+    background: url("../images/coverimage1.png") no-repeat center;
+    width: 450px;
+    height: 300px;
+    border-radius: 20px;
+    background-size: cover;
+}
+.cover3 {
+    background: url("../images/coverimage1.png") no-repeat center;
+    width: 450px;
+    height: 300px;
+    border-radius: 20px;
+    background-size: cover;
+}
+.screen1 {
+    background: url("../images/iphone15.png") no-repeat center;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    margin: 30px 125px;
+    background-size: cover;
+}
+.screen2 {
+    background: url("../images/iphone16.png") no-repeat center;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    margin: 30px 125px;
+    background-size: cover;
+}
+.screen3 {
+    background: url("../images/iphone17.png") no-repeat center;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    margin: 30px 125px;
+    background-size: cover;
+}
+.heading2 {
+    font: normal bold 40px 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    margin-top: 20px;
+}
+.heading3{
+    font: normal bold 40px 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    margin-top: 20px;
+}
+.heading4{
+    font: normal bold 40px 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    margin-top: 20px;
+}
+.text1 {
+    font: normal  bold 25px 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 15px;
+    word-spacing: 15px;
+}
+.text2 {
+    font: normal  bold 25px 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 15px;
+    word-spacing: 15px;
+}
+.text3 {
+    font: normal  bold 25px 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 15px;
+    word-spacing: 15px;
+}
+.btn1{
+    background-color: #e3e3e3;
+    width: 150px;
+    height: 50px;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    font: normal  900 25px 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 4px 160px;
+    border-radius: 12px;
+}
+.btn2{
+    background-color: #e3e3e3;
+    width: 150px;
+    height: 50px;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    font: normal  900 25px 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 4px 160px;
+    border-radius: 12px;
+}
+.btn3{
+    background-color: #e3e3e3;
+    width: 150px;
+    height: 50px;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    font: normal  900 25px 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 4px 160px;
+    border-radius: 12px;
+}
+:hover.btn1{
+    font-family: "Parkinsans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 900;
+    font-style: normal;
+    background-color:rgb(179, 180, 180); 
+}
+:hover.btn2{
+    font-family: "Parkinsans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 900;
+    font-style: normal;
+    background-color:rgb(179, 180, 180);
+}
+:hover.btn3{
+    font-family: "Parkinsans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 900;
+    font-style: normal;
+    background-color:rgb(179, 180, 180);
+}
+.div2 {
+    overflow:auto;
+    width: 2000px;
+    height: 800px;
+    background: url("../images/background.png") fixed center;
+    margin: 40px 10px;
+    border-radius: 25px;
+}
+.image1 {
+    width: 400px;
+    height: 400px;
+    float: left;
+    margin: 180px 120px ;
+    border-radius: 50%;
+    background:url("../images/iphone15.png") no-repeat center;
+    background-size: cover;
+}
+.image2 {
+    width: 400px;
+    height: 400px;
+    float: left;
+    margin: 180px 120px ;
+    border-radius: 50%;
+    background: url("../images/iphone16.png") no-repeat center;
+    background-size: cover;
+}
+.image3 {
+    width: 400px;
+    height: 400px;
+    float: left;
+    margin: 180px 120px ;
+    border-radius: 50%;
+    background: url("../images/iphone17.png") no-repeat center;
+    background-size: cover;
+}
+.span1 {
+    font: normal  900 25px 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 20px 0 20px 700px;
+}
+.a1 {
+    font: normal  900 25px 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 15px;
+}
